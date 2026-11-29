@@ -16,30 +16,48 @@
 
 <body>
     <section id="landing">
-        <nav>
-            <div class="row nav__row">
-                <div class="nav__logo">
-                  <img class="nav__logo--img" src="./assets/logo.2c489fc453a1783cbadacf914efa3df6.svg" alt="Logo">
-                  <div class="nav__logo--text">Treact</div>
-                </div>
-                 <a href="#" class="nav__link">About</a>
-                 <a href="#" class="nav__link">Blog</a>
-                 <a href="#" class="nav__link">Pricing</a>
-                 <a href="#" class="nav__link">Contact Us</a>
-                 <a href="#" class="nav__link">Login</a>
-                 <a href="#" class="nav__link nav__link--primary">Sign Up</a>
-                </div>
-                <button class="btn__menu" onclick="openMenu()">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                        class="btn__menu--svg">
-                        <line x1="3" y1="12" x2="21" y2="12"></line>
-                        <line x1="3" y1="6" x2="21" y2="6"></line>
-                        <line x1="3" y1="18" x2="21" y2="18"></line>
-                    </svg>
-                </button>
-            </div>
-        </nav>
+        
+</div>
+
+<nav>
+  <div class="row nav__row">
+
+    <div class="nav__logo">
+      <img
+        class="nav__logo--img"
+        src="./assets/logo.2c489fc453a1783cbadacf914efa3df6.svg"
+        alt="Logo">
+      <div class="nav__logo--text">Treact</div>
+    </div>
+
+    <div class="nav__links">
+      <a href="#" class="nav__link">About</a>
+      <a href="#" class="nav__link">Blog</a>
+      <a href="#" class="nav__link">Pricing</a>
+      <a href="#" class="nav__link">Contact Us</a>
+      <a href="#" class="nav__link">Login</a>
+      <a href="#" class="nav__link nav__link--primary">Sign Up</a>
+    </div>
+
+    <button class="btn__menu" onclick="openMenu()">
+      <svg xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="btn__menu--svg">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+
+  </div>
+</nav>  
         <div class="modal">
             <button class="btn__menu btn__menu--close" onclick="closeMenu()">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -172,7 +190,7 @@
 
     <div class="feature">
         <div class="feature__img">
-            <i class="fas fa-check-circle"></i>
+            <i class="fas fa-lock"></i>
         </div>
 
         <div class="feature__text">
@@ -248,7 +266,7 @@
 <figure class="quality__img--wrapper">
     <img
         class="quality__img"
-        src="./assets/hero-screenshot-2.241aac1fbc66db29d873.png"
+        src="./assets/hero-screenshot-1.40a097b525c2f8c9808e.png"
         alt="Website Screenshot"
     >
 </figure>
@@ -264,6 +282,12 @@
         src="./assets/hero-screenshot-2.241aac1fbc66db29d873.png"
         alt="Steps Dashboard"
     >
+    <img
+        src="./assets/dots.svg"
+        class="quality__dots"
+        alt=""
+/>
+
 </figure>
 
 <div class="steps__description">
@@ -360,10 +384,12 @@
 
         <div class="value">
 
-            <h3 class="value__title">
-                💲 Affordable
-            </h3>
-
+            <div class="value__title">
+    <span class="value__icon value__icon--green">
+        <i class="fas fa-dollar-sign"></i>
+    </span>
+    Affordable
+</div>
             <p class="value__para">
                 We promise to offer you the best rate we can - at par
                 with the industry standard.
@@ -373,9 +399,12 @@
 
         <div class="value">
 
-            <h3 class="value__title">
-                👜 Professionalism
-            </h3>
+            <div class="value__title">
+        <span class="value__icon value__icon--red">
+        <i class="fas fa-briefcase"></i>
+              </span>
+    Professionalism
+</div>
 
             <p class="value__para">
                 We assure you that our templates are designed and
@@ -421,7 +450,7 @@
 
 <div class="plans">
 
-    <div class="plan">
+    <div class="plan plan--personal">
         <h3>PERSONAL</h3>
         <h2>$17.99</h2>
         <p>MONTHLY</p>
@@ -457,7 +486,8 @@
         </button>
     </div>
 
-    <div class="plan">
+    <div class="plan plan--enterprise">
+
         <h3>ENTERPRISE</h3>
         <h2>$57.99</h2>
         <p>MONTHLY</p>
@@ -527,28 +557,16 @@
             cupidatat non proident, sunt in culpa qui officia.
         </p>
 
-        <div class="testimonial__bottom">
+                <div class="testimonial__buttons">
+                   <button>
+                       <i class="fas fa-arrow-left"></i>
+                  </button>
 
-            <div class="testimonial__profile">
-
-                <img
-                    class="testimonial__profile--img"
-                    src="./assets/photo-1494790108377-be9c29b29330.avif"
-                    alt="Charlotte Hale"
-                >
-
-                <div>
-                    <h4>Charlotte Hale</h4>
-                    <p>Director, Delos Inc.</p>
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
+                   <button>
+                       <i class="fas fa-arrow-right"></i>
+                   </button>
 </div>
+            
                 </div>
             </div>
         </section>
@@ -570,7 +588,33 @@
         <button class="start__btn start__btn--secondary">
             Contact Us
         </button>
+<div class="testimonial__buttons">
+    <button>
+        <i class="fas fa-arrow-left"></i>
+    </button>
 
+    <button>
+        <i class="fas fa-arrow-right"></i>
+    </button>
+</div>
+
+<div class="testimonial__profile">
+    <img
+        class="testimonial__profile--img"
+        src="./assets/photo-1494790108377-be9c29b29330.avif"
+        alt="Charlotte Hale"
+    >
+
+    <div>
+        <h4>Charlotte Hale</h4>
+        <p>Director, Delos Inc.</p>
+    </div>
+</div>
+
+</div>
+</div>
+</div>
+</section>
     </div>
 
 </div>
@@ -580,8 +624,12 @@
     </main>
     <footer>
         <div class="row footer__row">
-            <div class="footer__logo">
-    <h2>Treact Inc.</h2>
+        <div class="footer__logo">
+    <img
+        src="./assets/logo-light.svg"
+        alt="Treact Logo"
+    >
+    <h2>Treact</h2>
 </div>
 
 <div class="footer__links">
@@ -635,7 +683,21 @@
     <h3>Treact Inc.</h3>
 
     <p>© 2018 Treact Inc. All Rights Reserved.</p>
+<div class="footer__socials">
 
+    <a href="#">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="#">
+        <i class="fab fa-twitter"></i>
+    </a>
+
+    <a href="#">
+        <i class="fab fa-youtube"></i>
+    </a>
+
+</div>
 </div>
         </div>
     </footer>
